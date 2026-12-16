@@ -3,7 +3,7 @@
 
 package:
   name: r-shinyeffects
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7160fd7ebf7b551af829ab84f4a7750c502ffedc6ff28438db67e60a13c84aaa
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
